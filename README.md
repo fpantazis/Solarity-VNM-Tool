@@ -4,7 +4,7 @@
 οικιακό πρόγραμμα, με βάση τη **δική σας πραγματική κατανάλωση** και τις **επίσημες τιμές της ΔΕΗ για
 κάθε μήνα**.
 
-Απευθύνεται σε **κάθε οικιακό πελάτη της ΔΕΗ** — όχι μόνο σε μέλη ενεργειακών κοινοτήτων.
+Απευθύνεται σε **κάθε οικιακό πελάτη της ΔΕΗ**,  όχι μόνο σε μέλη ενεργειακών κοινοτήτων.
 
 > **Greek electricity bill calculator (ΔΕΗ / PPC) for Windows.** Reads your own bills, compares
 > residential tariff plans against your real consumption, analyses dynamic (day-ahead / spot)

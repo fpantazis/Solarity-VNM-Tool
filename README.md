@@ -53,7 +53,7 @@
 
 Κατεβάστε το τελευταίο `Solarity-VNM.exe` από τις
 [**Εκδόσεις (Releases)**](https://github.com/fpantazis/Solarity-VNM-Tool/releases/latest).
-Δεν απαιτείται εγκατάσταση — ένα αρχείο, τρέχει απευθείας σε Windows.
+Δεν απαιτείται εγκατάσταση, τρέχει απευθείας σε Windows.
 
 Οδηγίες χρήσης: [`Solarity-VNM-Οδηγίες-v2.0.pdf`](Solarity-VNM-Οδηγίες-v2.0.pdf)
 
